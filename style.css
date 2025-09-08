@@ -1,0 +1,90 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    
+    
+}
+header{
+    background-image:linear-gradient() ;
+    background-color: #303495 !important;
+    min-height: 100px;
+    align-items: center;
+    color: white;
+  justify-content: space-around;
+}
+header h1{
+    margin-left: 15px;
+}
+header p{
+    color: darkgoldenrod;
+    margin-left: 10px;
+    margin-bottom: 0px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+header form{
+    margin-bottom: 0px;
+}
+.Wall{
+    width: 95%;
+    margin-left:  15px;
+    
+    
+}
+.panel{
+    height: 200px;
+}
+.panal-button{
+    margin-left: 20px;
+
+}
+.main-panal{
+    background-color:#303495 ;
+}
+p a{
+    text-decoration: none;
+    margin-left: 8px;
+}
+p img{
+    height: 50px;
+    width: 50px;
+    object-fit: cover;
+}
+.pragraph-img{
+    height: 50px;
+}
+.friend{
+    display: flex;
+    justify-content: center;
+    background-color: #303495 !important;
+}
+.mein img{
+    height: 100px;
+    width: 100px;
+    display: flex;
+    border: 2px solid gray;
+    margin-left: 10px;
+}
+.friend-button{
+    width: 50px;
+}
+.button-main{
+    background-color: #75f94d;
+    margin-top: 50px;
+    border: #75f94d;
+}
+.margin{
+    margin-top: 30px;
+    
+}
+.margin li{
+    list-style: none;
+    line-height: 30px;
+}
+.profile-button{
+   margin-left: 375px;
+}
+.dobbler-pic{
+    width: 23%;
+    float: left;
+}
